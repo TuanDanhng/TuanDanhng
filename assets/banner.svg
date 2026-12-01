@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">Nguyen Tuan Danh — software, IoT and 3D printing</title>
+<desc id="desc">A dark blue banner with a geometric wireframe cube and the words Build useful things. Connect digital and physical.</desc>
+<rect width="1200" height="260" rx="20" fill="#101c30"/>
+<path d="M0 258H1200" stroke="#37c8b1" stroke-width="4"/>
+<g fill="none" stroke="#37c8b1" stroke-width="2.5" stroke-linejoin="round">
+<path d="M1010 50 1100 100 1010 150 920 100Z M920 100v90l90 50 90-50v-90 M1010 150v90"/>
+<path d="m955 80 90 50v90 M1065 80l-90 50v90" opacity=".25"/>
+</g>
+<text x="58" y="64" fill="#68dfcb" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">SOFTWARE / IoT / 3D PRINTING</text>
+<text x="55" y="125" fill="#f1f5fc" font-family="Arial, sans-serif" font-size="46" font-weight="700">Nguyen Tuan Danh</text>
+<text x="58" y="176" fill="#c3cfdf" font-family="Arial, sans-serif" font-size="23">Build useful things. Connect digital and physical.</text>
+<text x="58" y="217" fill="#9eafc6" font-family="Arial, sans-serif" font-size="17">Local-first tools · Hands-on projects · Open-source contributions</text>
+</svg>
