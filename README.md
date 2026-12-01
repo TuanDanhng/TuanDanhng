@@ -1,58 +1,59 @@
+![Nguyen Tuan Danh — software, IoT and 3D printing](assets/banner.svg)
+
 <div align="center">
 
-# Nguyen Tuan Danh
+**Practical software. Physical projects. Reproducible results.**
 
-### Software · IoT · 3D Printing
-
-Building local-first tools that connect software with the physical world.
-
-[Featured project](https://github.com/TuanDanhng/img2stl) · [Open-source contribution](https://github.com/makerspet/oomwoo/pull/89) · [Repositories](https://github.com/TuanDanhng?tab=repositories)
+[Explore img2stl](https://github.com/TuanDanhng/img2stl) &nbsp; / &nbsp; [Community contribution](https://github.com/makerspet/oomwoo/pull/89) &nbsp; / &nbsp; [All repositories](https://github.com/TuanDanhng?tab=repositories)
 
 </div>
 
+## Hello, I'm Danh
+
+I build local-first tools and explore the intersection of software, connected devices, and 3D printing. I enjoy taking an idea from code to something tangible—and documenting enough for someone else to reproduce it.
+
+| Building | Exploring | Contributing |
+| :--- | :--- | :--- |
+| Local 3D generation and printing workflows | Robotics, simulation, and device integration | Small, testable improvements to community projects |
+
+## Selected work
+
+### 01 / img2stl
+**Character art → 3D meshes → physical prints**
+
+A local application that turns 2D character illustrations into STL and GLB meshes for 3D printing workflows.
+
+[![img2stl showcase: artwork and generated 3D models](https://raw.githubusercontent.com/TuanDanhng/img2stl/main/docs/assets/showcase.png)](https://github.com/TuanDanhng/img2stl)
+
+- **Rust:** dimensional scaling, flat-base cutting, and mesh validation.
+- **Python:** local GPU generation pipeline.
+- **Web interface:** previews, progress tracking, and job history.
+
+[**View source & documentation →**](https://github.com/TuanDanhng/img2stl)
+
+<sub>Personal, educational, and non-commercial use. See the project's license and model terms.</sub>
+
+### 02 / OOMWOO contribution
+**Better measurements for an open-source robot project**
+
+Reproduced a benchmark issue where the process sampler could include itself in CPU and memory measurements. Submitted a proposed patch with a runnable regression check for absent and real workloads.
+
+[**Read the proposal · PR #89 →**](https://github.com/makerspet/oomwoo/pull/89) · [Contribution fork](https://github.com/TuanDanhng/oomwoo)
+
+<sub>Community contribution, not a project I created. Submitted for maintainer review; follow the PR for current status.</sub>
+
+## Tools in practice
+
+**Rust** · **Python** · **Bash** · **Git & GitHub**
+
+Used across the projects and contributions above—not a proficiency ranking.
+
+## Beyond the screen
+
+3D printing, mesh processing, IoT experiments, and learning robotics through hands-on projects.
+
 ---
 
-## About
-
-I build practical tools and explore how software can support making, connected devices, and robotics. I enjoy turning ideas into working projects, documenting the process, and validating changes with reproducible checks.
-
-- **Building:** local workflows for 3D generation and printing.
-- **Exploring:** robotics, simulation, and device integration.
-- **Contributing:** focused improvements with clear reproductions and tests.
-
-## Featured project
-
-### [img2stl — From character art to 3D meshes](https://github.com/TuanDanhng/img2stl)
-
-A local application for turning 2D character illustrations into STL and GLB meshes for 3D printing workflows.
-
-[![img2stl preview: character artwork and generated 3D models](https://raw.githubusercontent.com/TuanDanhng/img2stl/main/docs/assets/showcase.png)](https://github.com/TuanDanhng/img2stl)
-
-| Area | Implementation |
-| :--- | :--- |
-| Mesh processing | Rust pipeline for scaling, flat-base cutting, and mesh checks |
-| Generation | Python pipeline designed for local GPU execution |
-| Workflow | Local web interface with previews, progress, and job history |
-| Outputs | STL, GLB, and mesh reports |
-
-**[Explore the project →](https://github.com/TuanDanhng/img2stl)**
-
-<sub>Personal, educational, and non-commercial use. See the repository for licensing and model terms.</sub>
-
-## Open-source contributions
-
-### [OOMWOO](https://github.com/makerspet/oomwoo) · DIY robot vacuum
-
-**[Benchmark sampler self-exclusion proposal · PR #89](https://github.com/makerspet/oomwoo/pull/89)**
-
-Reproduced a process-selection issue that could include the benchmark sampler in its own CPU and memory measurements. Submitted a proposed patch and a runnable regression check covering both absent and real workloads.
-
-<sub>Submitted for maintainer review; not merged at the time of this profile update. Follow the PR for current status.</sub>
-
-## Areas of interest
-
-**Local-first applications** / **3D printing & mesh processing** / **IoT & connected devices** / **Robotics & simulation**
-
----
-
-<sub>Selected work is highlighted above. Browse the public repositories for source code, documentation, and ongoing experiments.</sub>
+<div align="center">
+<sub>Build it. Test it. Document what actually works.</sub>
+</div>
