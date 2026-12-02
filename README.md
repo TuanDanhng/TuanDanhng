@@ -4,7 +4,9 @@
 
 **Practical software. Physical projects. Reproducible results.**
 
-[Explore img2stl](https://github.com/TuanDanhng/img2stl) &nbsp; / &nbsp; [Community contribution](https://github.com/makerspet/oomwoo/pull/89) &nbsp; / &nbsp; [All repositories](https://github.com/TuanDanhng?tab=repositories)
+[3D printing · img2stl](#01--img2stl) &nbsp; / &nbsp; [Creative tools · RefStudio](#02--refstudio) &nbsp; / &nbsp; [Open source · OOMWOO](#03--oomwoo-contribution)
+
+[Browse all repositories →](https://github.com/TuanDanhng?tab=repositories)
 
 </div>
 
@@ -33,7 +35,27 @@ A local application that turns 2D character illustrations into STL and GLB meshe
 
 <sub>Personal, educational, and non-commercial use. See the project's license and model terms.</sub>
 
-### 02 / OOMWOO contribution
+---
+
+### 02 / RefStudio
+**Visual references → creative canvas → reusable workflows**
+
+My customized fork of [PoseWear](https://github.com/atuizz/posewear): a browser-based visual reference library and creative studio for drawing, photography, and image-generation workflows.
+
+[![RefStudio infinite canvas with reference cards, notes, and output preview](https://raw.githubusercontent.com/TuanDanhng/RefStudio/main/docs/studio-en.jpg)](https://github.com/TuanDanhng/RefStudio)
+
+- **Creative canvas:** arrange visual references, connect notes, and compare outputs.
+- **Reference tools:** side-by-side comparison, composition guides, and gesture practice.
+- **Flexible workflows:** reusable recipes, prompt exports, and local-engine integration.
+- **Multilingual interface:** includes English and Vietnamese.
+
+[**Explore my fork →**](https://github.com/TuanDanhng/RefStudio) · [English documentation](https://github.com/TuanDanhng/RefStudio/blob/main/README.en.md) · [Tiếng Việt](https://github.com/TuanDanhng/RefStudio/blob/main/README.vi.md)
+
+<sub>Fork of atuizz/posewear, not the original project. Code is MIT-licensed; reference images have separate usage terms. See the repository for attribution and licenses.</sub>
+
+---
+
+### 03 / OOMWOO contribution
 **Better measurements for an open-source robot project**
 
 Reproduced a benchmark issue where the process sampler could include itself in CPU and memory measurements. Submitted a proposed patch with a runnable regression check for absent and real workloads.
@@ -44,7 +66,7 @@ Reproduced a benchmark issue where the process sampler could include itself in C
 
 ## Tools in practice
 
-**Rust** · **Python** · **Bash** · **Git & GitHub**
+**Rust** · **Python** · **JavaScript** · **Bash** · **Git & GitHub**
 
 Used across the projects and contributions above—not a proficiency ranking.
 
