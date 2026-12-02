@@ -34,7 +34,7 @@ A local-first workspace built with Rust and Svelte for managing coding-agent ses
 - **Ubuntu distribution:** downloadable Ubuntu 24.04 amd64 desktop package and prebuilt Docker image; no npm setup for users.
 - **Verified packaging:** native window lifecycle, Docker persistence, and offline engine tests; live-provider validation is still in progress.
 
-[**Explore Agent Desk →**](https://github.com/TuanDanhng/agent-desk) · [Releases](https://github.com/TuanDanhng/agent-desk/releases/tag/v0.1.0)
+[**Explore Agent Desk →**](https://github.com/TuanDanhng/agent-desk) · [Releases](https://github.com/TuanDanhng/agent-desk/releases/tag/v0.1.1)
 
 <sub>Early alpha. Check the repository and release notes for verified platforms and current limitations.</sub>
 
