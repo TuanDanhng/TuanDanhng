@@ -18,7 +18,7 @@ I build local-first tools and explore the intersection of software, connected de
 
 | Building | Exploring | Contributing |
 | :--- | :--- | :--- |
-| Local 3D generation and printing workflows | Robotics, simulation, and device integration | Small, testable improvements to community projects |
+| Local 3D generation and printing workflows | Creative tools, mesh processing, and device integration | Small, testable improvements to community projects |
 
 ## Selected work
 
@@ -74,7 +74,7 @@ Used across the projects and contributions above—not a proficiency ranking.
 
 ## Beyond the screen
 
-3D printing, mesh processing, IoT experiments, and learning robotics through hands-on projects.
+3D printing, mesh processing, IoT experiments, and hands-on making.
 
 ![Section divider](assets/divider.svg)
 
