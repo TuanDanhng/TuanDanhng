@@ -4,6 +4,8 @@
 
 **Practical software. Physical projects. Reproducible results.**
 
+<sub>LOCAL-FIRST TOOLS &nbsp; · &nbsp; CREATIVE WORKFLOWS &nbsp; · &nbsp; HANDS-ON MAKING</sub>
+
 [3D printing · img2stl](#01--img2stl) &nbsp; / &nbsp; [Creative tools · RefStudio](#02--refstudio) &nbsp; / &nbsp; [Open source · OOMWOO](#03--oomwoo-contribution)
 
 [Browse all repositories →](https://github.com/TuanDanhng?tab=repositories)
@@ -35,7 +37,7 @@ A local application that turns 2D character illustrations into STL and GLB meshe
 
 <sub>Personal, educational, and non-commercial use. See the project's license and model terms.</sub>
 
----
+![Section divider](assets/divider.svg)
 
 ### 02 / RefStudio
 **Visual references → creative canvas → reusable workflows**
@@ -53,7 +55,7 @@ My customized fork of [PoseWear](https://github.com/atuizz/posewear): a browser-
 
 <sub>Fork of atuizz/posewear, not the original project. Code is MIT-licensed; reference images have separate usage terms. See the repository for attribution and licenses.</sub>
 
----
+![Section divider](assets/divider.svg)
 
 ### 03 / OOMWOO contribution
 **Better measurements for an open-source robot project**
@@ -66,7 +68,7 @@ Reproduced a benchmark issue where the process sampler could include itself in C
 
 ## Tools in practice
 
-**Rust** · **Python** · **JavaScript** · **Bash** · **Git & GitHub**
+![Project toolkit: Rust, Python, JavaScript, Bash, Git and GitHub](assets/toolkit.svg)
 
 Used across the projects and contributions above—not a proficiency ranking.
 
@@ -74,8 +76,12 @@ Used across the projects and contributions above—not a proficiency ranking.
 
 3D printing, mesh processing, IoT experiments, and learning robotics through hands-on projects.
 
----
+![Section divider](assets/divider.svg)
+
+![Build it. Test it. Document what actually works.](assets/footer.svg)
 
 <div align="center">
-<sub>Build it. Test it. Document what actually works.</sub>
+
+[img2stl](https://github.com/TuanDanhng/img2stl) &nbsp; · &nbsp; [RefStudio](https://github.com/TuanDanhng/RefStudio) &nbsp; · &nbsp; [OOMWOO contribution](https://github.com/makerspet/oomwoo/pull/89)
+
 </div>
