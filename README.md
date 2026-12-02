@@ -6,7 +6,7 @@
 
 <sub>LOCAL-FIRST TOOLS &nbsp; · &nbsp; CREATIVE WORKFLOWS &nbsp; · &nbsp; HANDS-ON MAKING</sub>
 
-[3D printing · img2stl](#01--img2stl) &nbsp; / &nbsp; [Creative tools · RefStudio](#02--refstudio) &nbsp; / &nbsp; [Open source · OOMWOO](#03--oomwoo-contribution)
+[Agent workspace · Agent Desk](#agent-desk--coding-agent-workspace) &nbsp; / &nbsp; [3D printing · img2stl](#01--img2stl) &nbsp; / &nbsp; [Creative tools · RefStudio](#02--refstudio) &nbsp; / &nbsp; [Open source · OOMWOO](#03--oomwoo-contribution)
 
 [Browse all repositories →](https://github.com/TuanDanhng?tab=repositories)
 
@@ -21,6 +21,24 @@ I build local-first tools and explore the intersection of software, connected de
 | Local 3D generation and printing workflows | Creative tools, mesh processing, and device integration | Small, testable improvements to community projects |
 
 ## Selected work
+
+### Agent Desk / Coding-agent workspace
+**Tasks → conversations → approvals → review**
+
+A local-first workspace built with Rust and Svelte for managing coding-agent sessions without juggling terminal windows.
+
+[![Agent Desk task and session workspace](https://raw.githubusercontent.com/TuanDanhng/agent-desk/main/docs/workspace.png)](https://github.com/TuanDanhng/agent-desk)
+
+- **Persistent sessions:** SQLite-backed history and per-session drafts.
+- **Attention inbox:** approvals, failed sessions, and tasks ready for review.
+- **Ubuntu distribution:** desktop packaging and a Docker browser deployment.
+- **Explicit boundaries:** offline lifecycle tests and demo verification; live-provider validation is still in progress.
+
+[**Explore Agent Desk →**](https://github.com/TuanDanhng/agent-desk) · [Releases](https://github.com/TuanDanhng/agent-desk/releases)
+
+<sub>Early alpha. Check the repository and release notes for verified platforms and current limitations.</sub>
+
+![Section divider](assets/divider.svg)
 
 ### 01 / img2stl
 **Character art → 3D meshes → physical prints**
