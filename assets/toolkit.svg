@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="98" viewBox="0 0 900 98" role="img" aria-labelledby="title desc">
+<title id="title">Project toolkit</title><desc id="desc">Rust, Python, JavaScript, Bash, Git and GitHub. Technologies used across selected projects.</desc>
+<rect width="900" height="98" rx="16" fill="#101c30"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<g fill="#1c2d45" stroke="#38516e"><rect x="18" y="20" width="154" height="58" rx="10"/><rect x="190" y="20" width="154" height="58" rx="10"/><rect x="362" y="20" width="174" height="58" rx="10"/><rect x="554" y="20" width="130" height="58" rx="10"/><rect x="702" y="20" width="180" height="58" rx="10"/></g>
+<g font-size="18" font-weight="700"><text x="95" y="56" fill="#ffba97">Rust</text><text x="267" y="56" fill="#9bcfff">Python</text><text x="449" y="56" fill="#f2d878">JavaScript</text><text x="619" y="56" fill="#7ee1c9">Bash</text><text x="792" y="56" fill="#e3eaf4">Git / GitHub</text></g>
+</g></svg>
