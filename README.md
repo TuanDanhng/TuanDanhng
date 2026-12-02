@@ -31,10 +31,10 @@ A local-first workspace built with Rust and Svelte for managing coding-agent ses
 
 - **Persistent sessions:** SQLite-backed history and per-session drafts.
 - **Attention inbox:** approvals, failed sessions, and tasks ready for review.
-- **Ubuntu distribution:** desktop packaging and a Docker browser deployment.
-- **Explicit boundaries:** offline lifecycle tests and demo verification; live-provider validation is still in progress.
+- **Ubuntu distribution:** downloadable Ubuntu 24.04 amd64 desktop package and prebuilt Docker image; no npm setup for users.
+- **Verified packaging:** native window lifecycle, Docker persistence, and offline engine tests; live-provider validation is still in progress.
 
-[**Explore Agent Desk →**](https://github.com/TuanDanhng/agent-desk) · [Releases](https://github.com/TuanDanhng/agent-desk/releases)
+[**Explore Agent Desk →**](https://github.com/TuanDanhng/agent-desk) · [Releases](https://github.com/TuanDanhng/agent-desk/releases/tag/v0.1.0)
 
 <sub>Early alpha. Check the repository and release notes for verified platforms and current limitations.</sub>
 
