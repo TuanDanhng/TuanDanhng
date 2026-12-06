@@ -84,6 +84,15 @@ Reproduced a benchmark issue where the process sampler could include itself in C
 
 <sub>Community contribution, not a project I created. Submitted for maintainer review; follow the PR for current status.</sub>
 
+### 04 / Mi 9T Deck
+**Retired phone → desk display → local server monitor**
+
+An open-source Termux dashboard that gives a retired Mi 9T Pro a second life. Switch between a server dashboard, a shortcut deck and a dim ambient clock. The 3D-printable enclosure uses the same pair of mini feet in portrait and landscape.
+
+[![Mi 9T Pro dock in portrait and landscape (CAD render)](assets/mi9t-deck-dock.png)](https://github.com/TuanDanhng/mi-deck)
+
+[**Explore Mi 9T Deck →**](https://github.com/TuanDanhng/mi-deck)
+
 ## Tools in practice
 
 ![Project toolkit: Rust, Python, JavaScript, Bash, Git and GitHub](assets/toolkit.svg)
